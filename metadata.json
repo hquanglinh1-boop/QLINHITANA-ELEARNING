@@ -1,0 +1,6 @@
+{
+  "name": "QLINHITANA_LEARNING GPRO",
+  "description": "Nền tảng thiết kế bài giảng tương tác, video tương tác, và bài giảng e-learning tích hợp trợ lý AI chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

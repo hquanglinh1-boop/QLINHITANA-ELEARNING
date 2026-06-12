@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom stroke utility for bold branding style */
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+}
+
+.text-stroke-white-thin {
+  -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.25);
+}
+
+.bg-grid-amber-pattern {
+  background-size: 20px 20px;
+  background-image: linear-gradient(to right, rgba(251, 191, 36, 0.05) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(251, 191, 36, 0.05) 1px, transparent 1px);
+}
+
+.bg-grid-white-pattern {
+  background-size: 24px 24px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
